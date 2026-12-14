@@ -1,0 +1,64 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Candara", "Calibri", "Segoe UI", sans-serif;
+  font-size: 16px;
+  letter-spacing: 1.2px;
+  line-height: 1.6;
+  color: #C8C793;
+  background: #24201A;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: inherit;
+  color: #C8C793;
+  background-color: #24201A;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1,
+h2,
+h3,
+p,
+label,
+figcaption,
+th,
+td {
+  font-family: inherit;
+  color: #C8C793;
+  letter-spacing: 1.2px;
+}
+
+h1 {
+  font-size: 56px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
